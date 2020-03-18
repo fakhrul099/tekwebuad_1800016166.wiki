@@ -19,4 +19,4 @@ Welcome to the tekwebuad_1800016166 wiki!
 - ikuti petunjuk dan user agreement. tunggu sampai instalasi selesai
 
 
-
+Praktikum 1 Tekweb Lanjut.docx
